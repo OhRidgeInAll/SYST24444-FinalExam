@@ -1,3 +1,6 @@
+import Image from "next/image"
+
+import chefGif from "@/assets/swedish-chef.gif"
 import { getRecipes } from "@/lib/recipes"
 
 export default async function Page() {
@@ -9,7 +12,12 @@ export default async function Page() {
       <p className="mb-4 text-muted-foreground">
         Loaded {recipes.length} recipes from the server.
       </p>
-        <img src={}"final-exam/assets/swedish-chef.gif"/>
+      <Image
+        src={chefGif}
+        alt="Swedish Chef"
+        className="my-4 h-auto w-64 rounded-lg"
+        unoptimized
+      />
       <ul className="space-y-2">
         {recipes.map((recipe) => (
           <li key={recipe.id} className="rounded-lg border p-3">
