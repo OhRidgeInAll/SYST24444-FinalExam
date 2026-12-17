@@ -1,13 +1,25 @@
-export default function Page() {
+import { getRecipes } from "@/lib/recipes"
+
+export default async function Page() {
+  const recipes = await getRecipes()
+
   return (
-    <section className="flex max-w-2xl flex-col gap-4">
-      <p className="text-sm font-medium tracking-wide text-muted-foreground uppercase">
-        SYST24444 Final Exam
+    <section className="my-4">
+      <h2 className="my-4 text-3xl font-bold text-primary">Recipes Data</h2>
+      <p className="mb-4 text-muted-foreground">
+        Loaded {recipes.length} recipes from the server.
       </p>
-      <p>Fetch fake car data</p>
-        <p>Car data go here in table</p>
-        <p>this time our app is blue, sorry for all the pink ones.</p>
-        <p> i forgot to make my base project in intellij before importing shadcdn so this is our placeholder</p>
+        <img src={}"final-exam/assets/swedish-chef.gif"/>
+      <ul className="space-y-2">
+        {recipes.map((recipe) => (
+          <li key={recipe.id} className="rounded-lg border p-3">
+            <span className="font-medium">{recipe.dishName}</span>{" "}
+            <span className="text-muted-foreground">
+              ({recipe.cuisineType})
+            </span>
+          </li>
+        ))}
+      </ul>
     </section>
   )
 }
