@@ -4,21 +4,10 @@ export default function Page() {
       <p className="text-sm font-medium tracking-wide text-muted-foreground uppercase">
         SYST24444 Final Exam
       </p>
-      <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-        Start here
-      </h1>
-      <p className="text-base leading-7 text-muted-foreground">
-        Your home page content goes here. The header, main area, and footer are
-        shared across every page and live in{" "}
-        <code className="rounded bg-muted px-1.5 py-0.5 font-mono text-sm text-foreground">
-          app/layout.tsx
-        </code>
-        . This content lives in{" "}
-        <code className="rounded bg-muted px-1.5 py-0.5 font-mono text-sm text-foreground">
-          app/page.tsx
-        </code>
-        .
-      </p>
+      <p>Fetch fake car data</p>
+        <p>Car data go here in table</p>
+        <p>this time our app is blue, sorry for all the pink ones.</p>
+        <p> i forgot to make my base project in intellij before importing shadcdn so this is our placeholder</p>
     </section>
   )
 }
