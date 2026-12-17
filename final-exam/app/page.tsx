@@ -12,6 +12,7 @@ import {
 } from "@/components/ui/table"
 import { cn } from "@/lib/utils"
 
+//copying the layout from https://files.tetervak.com/exams/data/ten-recipes.json
 interface Recipe {
   id: string
   dishName: string
